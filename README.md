@@ -1,16 +1,23 @@
-# muslim_pro
+# 🕌 Muslim
 
-A new Flutter project.
+> An all-in-one Islamic app: Quran with tafsir, prayer times with adhan notifications, Qibla and azkar.
 
-## Getting Started
+## Features
+- Full Quran reader with tafsir, bookmarks and favourites
+- Prayer times by location with adhan notifications and per-prayer settings
+- Qibla compass using device sensors
+- Morning/evening and after-prayer azkar
+- Record your own recitation and play it back
+- Share and copy ayat
 
-This project is a starting point for a Flutter application.
+## Tech
+Flutter · BLoC · get_it / injectable · geolocator · flutter_local_notifications · audioplayers
 
-A few resources to get you started if this is your first Flutter project:
+## Run it
+```bash
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+Built by [Ahmed Mostafa](https://github.com/ahmedmostafa147)
